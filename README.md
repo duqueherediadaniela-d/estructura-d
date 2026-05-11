@@ -1,0 +1,2 @@
+# estructura-d
+clase estructura
